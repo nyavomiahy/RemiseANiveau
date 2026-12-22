@@ -43,7 +43,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse : meta viewport : la valeur passer vers content permet de savoir comment le navigateur doit afficher la page sur differente appareils ensuite separation thead et tbody :thead pour l'entete du table et le tvody pour le corps le contenue du tableau
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
