@@ -1,56 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Équipements | Prêt de matériel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Équipements | Prêt de matériel</title>
 </head>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 <body>
-  <div>
-    <h1>Prêt de matériel</h1>
-    <nav>
-      <a href="index.html">Accueil</a>
-      <a href="liste.html">Équipements</a>
-      <a href="formulaire.html">Nouveau prêt</a>
-    </nav>
-   </div>
+    <div>
+        <h1>Prêt de matériel</h1>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+               aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav">
+                        <a class="nav-link" href="index.html">Acceuil</a>
+                        <a class="nav-link active" aria-current="page" href="liste.html">Équipements</a>
+                        <a class="nav-link" href="formulaire.html">Nouveau prêt</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
 
-  <div>
-    <h2>Équipements</h2>
-    <table border="1">
-      <thead>
-        <tr>
-          <th>Référence</th><th>Désignation</th><th>État</th><th>Action</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>VP-001</td><td>Vidéoprojecteur</td><td>Disponible</td>
-          <td><a href="___">Voir</a></td>
-        </tr>
-        <tr>
-            <td>VP-02</td>
-            <td>Television</td>
-            <td>Disponible</td>
-            <td><a href="">voir</a></td>
-        </tr>
-        <tr>
-            <td>VP-003</td>
-            <td>ecran </td>
-            <td>Prête</td>
-            <td><a href="">voir</a></td>
-        </tr><tr>
-            <td>VP-004</td>
-            <td>Micro</td>
-            <td>Disponible</td>
-            <td><a href="">voir</a></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+    <div>
+        <h2>Équipements</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Référence</th>
+                    <th>Désignation</th>
+                    <th>État</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>VP-001</td>
+                    <td>Vidéoprojecteur</td>
+                    <td>Disponible</td>
+                    <td><a href="___">Voir</a></td>
+                </tr>
+                <tr>
+                    <td>VP-02</td>
+                    <td>Television</td>
+                    <td>Disponible</td>
+                    <td><a href="">voir</a></td>
+                </tr>
+                <tr>
+                    <td>VP-003</td>
+                    <td>ecran </td>
+                    <td>Prête</td>
+                    <td><a href="">voir</a></td>
+                </tr>
+                <tr>
+                    <td>VP-004</td>
+                    <td>Micro</td>
+                    <td>Disponible</td>
+                    <td><a href="">voir</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 
-  <footer>
-    <p>© 2026 ITUniversity</p>
-  </footer>
+    <footer>
+        <p>© 2026 ITUniversity</p>
+    </footer>
 </body>
+
 </html>
