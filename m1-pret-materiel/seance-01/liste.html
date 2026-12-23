@@ -32,8 +32,10 @@
 
     <div>
         <h2>Équipements</h2>
-        <table border="1">
-            <thead>
+        <table class="table table-hover"> <!-- survol-->
+            <!-- <table class="table table-striped"> alterner les couleur  -->
+
+            <thead class="table-dark">
                 <tr>
                     <th>Référence</th>
                     <th>Désignation</th>
@@ -45,26 +47,26 @@
                 <tr>
                     <td>VP-001</td>
                     <td>Vidéoprojecteur</td>
-                    <td>Disponible</td>
-                    <td><a href="___">Voir</a></td>
+                    <td><span class="badge text-bg-success">Disponible</span></td>
+                    <td><a class="btn btn-primary" href="">voir</a></td>
                 </tr>
                 <tr>
                     <td>VP-02</td>
                     <td>Television</td>
-                    <td>Disponible</td>
-                    <td><a href="">voir</a></td>
+                    <td><span class="badge text-bg-success">Disponible</span>   </td>
+                    <td><a class="btn btn-primary" href="">voir</a></td>
                 </tr>
                 <tr>
                     <td>VP-003</td>
                     <td>ecran </td>
-                    <td>Prête</td>
-                    <td><a href="">voir</a></td>
+                    <td><span class="badge text-bg-danger">Prête</span></td>
+                    <td><a class="btn btn-primary" href="">voir</a></td>
                 </tr>
                 <tr>
                     <td>VP-004</td>
                     <td>Micro</td>
-                    <td>Disponible</td>
-                    <td><a href="">voir</a></td>
+                    <td><span class="badge text-bg-warning">en panne</span></td>
+                    <td><a class="btn btn-primary" href="">voir</a></td>
                 </tr>
             </tbody>
         </table>
