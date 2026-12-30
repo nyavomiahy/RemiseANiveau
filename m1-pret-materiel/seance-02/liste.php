@@ -55,25 +55,25 @@
                                 <td>VP-001</td>
                                 <td>Vidéoprojecteur</td>
                                 <td><span class="badge text-bg-success">Disponible</span></td>
-                                <td><a class="btn btn-primary" href="">voir</a></td>
+                                <td><a class="btn btn-primary" href="detail.php">voir</a></td>
                             </tr>
                             <tr>
                                 <td>VP-02</td>
                                 <td>Television</td>
                                 <td><span class="badge text-bg-success">Disponible</span> </td>
-                                <td><a class="btn btn-primary" href="">voir</a></td>
+                                <td><a class="btn btn-primary" href="detail.php">voir</a></td>
                             </tr>
                             <tr>
                                 <td>VP-003</td>
                                 <td>ecran </td>
                                 <td><span class="badge text-bg-danger">Prête</span></td>
-                                <td><a class="btn btn-primary" href="">voir</a></td>
+                                <td><a class="btn btn-primary" href="detail.php">voir</a></td>
                             </tr>
                             <tr>
                                 <td>VP-004</td>
                                 <td>Micro</td>
                                 <td><span class="badge text-bg-warning">en panne</span></td>
-                                <td><a class="btn btn-primary" href="detail.html">voir</a></td>
+                                <td><a class="btn btn-primary" href="detail.php">voir</a></td>
                             </tr>
                         </tbody>
                     </table>

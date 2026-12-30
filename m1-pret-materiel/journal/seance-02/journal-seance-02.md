@@ -31,8 +31,8 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
-| | 2 | | | |
+|1 | 1 |connexion pdo |difiiculte pas de savoir sur les mode  | expliquer moi la fonction connexion et le fonctionnement des mode attr et les autre
+| 2|1  | | | |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
