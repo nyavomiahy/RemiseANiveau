@@ -1,3 +1,22 @@
+<?php 
+ require __DIR__ . '/inc/db.php';
+ $pdo = connecter();
+ $equiptements = $pdo->query('SELECT * FROM equipements order by reference')->fetchAll();
+if($equiptements === false){
+    $equiptements = [];
+    echo "Aucun équipement trouvé.";
+}
+
+function getbadge($etat){
+    if ($etat == 'Disponible') {
+        return 'badge text-bg-success';
+    } elseif ($etat == 'Prêté') {
+        return 'badge text-bg-danger';
+    } elseif ($etat == 'En panne') {
+        return 'badge text-bg-warning';
+    }
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -75,6 +94,14 @@
                                 <td><span class="badge text-bg-warning">en panne</span></td>
                                 <td><a class="btn btn-primary" href="detail.php">voir</a></td>
                             </tr>
+                            <?php foreach($equiptements as $eq): ?> 
+                            <tr>
+                                <td><?= e($eq['reference']) ?></td>
+                                <td><?= e($eq['designation']) ?></td>
+                                <td><span class="<?= e(getbadge($eq['etat'])) ?>"><?= e($eq['etat']) ?></span></td>
+                                <td><a class="btn btn-sm btn-outline-primary" href="detail.php?id=<?= (int) e($eq['id']) ?>">voir</a></td>
+                            </tr>
+                            <?php endforeach; ?>
                         </tbody>
                     </table>
                 </div>

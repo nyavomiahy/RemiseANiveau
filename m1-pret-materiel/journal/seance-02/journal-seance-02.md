@@ -31,8 +31,8 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-|1 | 1 |connexion pdo |difiiculte pas de savoir sur les mode  | expliquer moi la fonction connexion et le fonctionnement des mode attr et les autre
-| 2|1  | | | |
+|30 | 1 |connexion pdo |difiiculte pas de savoir sur les mode  | expliquer moi la fonction connexion et le fonctionnement des mode attr et les autre
+| 30|2  |affichage |nom dans le schema.sql non egale aux non affiche dans la fonction getbadge | revue des codes |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -45,9 +45,9 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 > Réponse :
  php.init : creation table et connexion et 2eme revue ds tables et rexcution des requete , PDO::ERRMODE_EXCEPTION envoie une exception et utilisation du try catch, .sqlite non versionne : en raison du gitingore
+
 **Partie 2 : quelle différence entre `<?= ... ?>` et `<?php echo ... ?>` ? Pourquoi `(int)` devant `$eq['id']` ?**
 
-> Réponse :
 
 **Partie 3 : que se passe-t-il à l'actualisation (F5) après un enregistrement ? Le résultat serait-il le même sans redirection ?**
 

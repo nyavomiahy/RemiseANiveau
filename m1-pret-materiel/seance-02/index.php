@@ -21,9 +21,9 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <div class="navbar-nav">
-                        <a class="nav-link active" aria-current="page" href="index.html">Acceuil</a>
-                        <a class="nav-link" href="liste.html">Équipements</a>
-                        <a class="nav-link" href="formulaire.html">Nouveau prêt</a>
+                        <a class="nav-link active" aria-current="page" href="index.php">Acceuil</a>
+                        <a class="nav-link" href="liste.php">Équipements</a>
+                        <a class="nav-link" href="formulaire.php">Nouveau prêt</a>
                     </div>
                 </div>
             </div>
